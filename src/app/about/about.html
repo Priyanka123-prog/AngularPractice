@@ -1,0 +1,34 @@
+<p *ngIf="isLoggedin">Welcome user</p>
+<p *ngIf="!isLoggedin">User is not logged in</p>
+<button (click)="changeState()">click</button>
+
+<ul>
+    <li *ngFor="let item of courses,index as i">{{i}}-{{item}}</li>
+</ul>
+<button (click)="changeRole('admin')">admin</button>
+<button (click)="changeRole('user')">user</button>
+<button (click)="changeRole('guest')">guest</button>
+
+<div [ngSwitch]="role">
+    <div *ngSwitchCase="'admin'">
+        <h1>admin dashboard</h1>
+    </div>
+    <div *ngSwitchCase="'user'">
+        <h1>user dashboard</h1>
+    </div>
+    <div *ngSwitchDefault>
+        <h1>guest dashboard</h1>
+    </div>
+</div>
+<p [ngClass]="{active:isActive,error:hasError}">welcome priyanka</p>
+
+<p [ngStyle]="{color:hasError? 'red':'green'}">welcome priya</p>
+<button [disabled]="isSubmit">rahul</button>
+<h1 [hidden]="isSubmit">rahul</h1>
+
+{{name|uppercase}}<br>
+<hr/>
+{{amount|reverse}}<br>
+<hr/>
+{{today|date:'shortTime'}}
+{{pi|number:'2.0-5'}}

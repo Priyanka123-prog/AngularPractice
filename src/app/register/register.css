@@ -1,0 +1,45 @@
+.container {
+  width: 450px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  box-shadow: 0 0 10px gray;
+  border-radius: 10px;
+}
+
+h2 {
+  text-align: center;
+  color: blue;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: darkblue;
+}

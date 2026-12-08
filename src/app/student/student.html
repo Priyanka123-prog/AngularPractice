@@ -1,0 +1,32 @@
+<h1>Student Registration form</h1>
+<form #studentForm="ngForm" (ngSubmit)="onSubmit(studentForm)">
+<p><label>Name:</label></p><br>
+<input type="text"  name="name"[(ngModel)]="student.name" placeholder="enter your name">
+<p><label>Gender:</label></p><br>
+<input type="radio" name="gender" value="male" [(ngModel)]="student.gender">Male
+<input type="radio" name="gender" value="female" [(ngModel)]="student.gender">female
+<input type="checkbox" name="isActive" [(ngModel)]="student.isActive">
+<p><label>IsActive</label></p><br>
+<p>
+    <select [(ngModel)]="student.course" name="course">
+       <option value="">Select option</option>
+       <option value="C">C</option>
+       <option value="Java">Java</option>
+       <option value="PHP">PHP</option>
+       <option value="Python">Python</option>
+       <option value="R">R</option>
+    </select>
+</p>
+<p>
+    <label>Select Skills</label>
+    <select [(ngModel)]="student.skills" name="skills" multiple>
+       <option value="C">C</option>
+       <option value="Java">Java</option>
+       <option value="PHP">PHP</option>
+       <option value="Python">Python</option>
+       <option value="R">R</option>
+    </select>
+</p>
+<button type="submit" [disabled]="studentForm.invalid">Register</button>
+</form>
+<p>{{result}}</p>

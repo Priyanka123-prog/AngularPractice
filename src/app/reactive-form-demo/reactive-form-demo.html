@@ -1,0 +1,13 @@
+<h1>Reactive Form Demo</h1>
+<form [formGroup]="form" (ngSubmit)="info()">
+  <input formControlName="email"/>
+  <button [disabled]="form.invalid">Submit</button>
+</form>
+<hr/>
+<form [formGroup]="addForm" (ngSubmit)="calculate()">
+  <label>Number 1:</label>
+  <input type="number" formControlName="num1"/><br>
+  <label>Number 2:</label>
+  <input type="number" formControlName="num2"/>
+  <button [disabled]="addForm.invalid">Add</button>
+</form>

@@ -1,0 +1,30 @@
+<h1>API practice</h1>
+<input type="text" [(ngModel)]="id" name="id" placeholder="enter id"><br><br>
+<input type="text" [(ngModel)]="name" name="name" placeholder="enter name"><br><br>
+<input type="text" [(ngModel)]="email" name="email" placeholder="enter email"><br><br>
+<input type="text" [(ngModel)]="address" name="address" placeholder="enter address"><br><br>
+
+<br><br>
+<button (click)="createProduct()">Add Product</button><br><br>
+<button (click)="updateProduct()">update Product</button><br><br>
+<button (click)="getUserDetails()">View All Records</button><br><br>
+
+<table border="1px salid black">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Address</th>
+    </tr>
+    <tr *ngFor="let item of responseData">
+        <td>{{item.id}}</td>
+        <td>{{item.name}}</td>
+        <td>{{item.email}}</td>
+        <td>{{item.address}}</td>
+        <td><button (click)="findProduct(item.id)">Find Product</button></td>
+        <td><button (click)="deleteProduct(item.id)">Delete Product</button></td>
+        
+    </tr>
+</table>
+
+{{result}}

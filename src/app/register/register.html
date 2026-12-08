@@ -1,0 +1,31 @@
+
+<div class="container">
+    <h1>Registration Form!</h1>
+    <form #registrationForm ="ngForm" (ngSubmit)="onSubmit()">
+       <label>Full Name</label>
+       <input type="text" name="fullName" [(ngModel)]="user.fullName"/>
+       <label>Email</label>
+       <input type="email" name="email" [(ngModel)]="user.email"/>
+       <label>Mobile No</label>
+       <input type="text" name="mobile" [(ngModel)]="user.mobile"/>
+       <label>Password</label>
+       <input type="password" name="password" [(ngModel)]="user.password"/>
+       <label>Confirm Password</label>
+       <input type="password" name="confirmPassword" [(ngModel)]="user.confirmPassword"/>
+       <label>Date Of Birth</label>
+       <input type="date" name="dob" [(ngModel)]="user.dob"/>
+       <label>Technology</label>
+       <select name="technology" [(ngModel)]="user.technology">
+        <option value="">Select Technology</option>
+        <option *ngFor ="let tech of technologies" [value]="tech">{{tech}}</option>
+       </select>
+       <label>Experiences</label>
+       <select name="experience" [(ngModel)]="user.experience">
+        <option value="">Select experience</option>
+        <option *ngFor ="let exp of experiences" [value]="exp">{{exp}}</option>
+       </select>
+       <label>Upload File</label>
+       <input type="file" (change)="onFileChange($event)">
+       <button type="submit">Register</button>
+    </form>
+</div>

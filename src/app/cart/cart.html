@@ -1,0 +1,10 @@
+<h1>Cart Services</h1>
+<button (click)="getProduct()">Get</button><br><br>
+<button (click)="getSingleProduct(1001)">Getsingle</button><br><br>
+<button (click)="createProduct()">Add</button><br><br>
+<button (click)="updateProduct(1021)">Update</button><br><br>
+<button (click)="deleteProduct(1001)">Delete</button><br><br>
+<button (click)="updatePartiallyProduct(1002)">update part</button><br><br>
+<h2>Response:</h2>
+
+<pre>{{ cart | json }}</pre>
